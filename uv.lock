@@ -1019,7 +1019,7 @@ wheels = [
 
 [[package]]
 name = "solnlib"
-version = "8.2.1"
+version = "8.2.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "defusedxml" },
@@ -1030,9 +1030,9 @@ dependencies = [
     { name = "sortedcontainers" },
     { name = "splunk-sdk" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/6b/79/0d195245908d64d7049a7c226c6192fb758bba03b879e00ccd065236819a/solnlib-8.2.1.tar.gz", hash = "sha256:be349226ccff5781342d1733c3b3e557dfd7e974ac39f5cbc435115ff9c40c17", size = 66273, upload-time = "2026-11-03T12:47:10.573Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/85/d8/e6d15beb58370a834e75bc90e69042ff11907637824cc07dbe9d744a2627/solnlib-8.2.2.tar.gz", hash = "sha256:db14cb51baf70f556f29a8210583e715814015c3aa332982778e2dde3d36d201", size = 66908, upload-time = "2026-12-04T07:35:02.179Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c3/c5/e7b8da1be01e15199c8adfe3238bef455541d9c69a3c2862abdd8fcad6c7/solnlib-8.2.1-py3-none-any.whl", hash = "sha256:698e51e851eb918e5742fce1bb6f41107a3ce578e475a9cc2b373dfdb06da629", size = 93905, upload-time = "2026-11-03T12:47:09.352Z" },
+    { url = "https://files.pythonhosted.org/packages/9e/d5/0bc18081be51906472cbeda50fcf87b02f02cf573d10583cf17d79fab4fe/solnlib-8.2.2-py3-none-any.whl", hash = "sha256:70bca2a1b1a2c8e283538b0d7be108fea259894c5d2b0d5ed9f1c55fc5ae6f39", size = 94587, upload-time = "2026-12-04T07:35:01.062Z" },
 ]
 
 [[package]]
