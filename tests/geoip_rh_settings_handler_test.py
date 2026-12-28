@@ -72,7 +72,7 @@ sys.modules["splunktaucclib.rest_handler.endpoint"] = mock_endpoint
 sys.modules["splunktaucclib.rest_handler.error"] = mock_error
 sys.modules["import_declare_test"] = MagicMock()
 
-import geoip_rh_settings  # noqa: E402  # type: ignore[import-not-found]
+import geoip_rh_settings  # noqa: E402
 import geoip_utils  # noqa: E402
 from geoip_utils import (  # noqa: E402
     DISTRIBUTION_STANZA,
