@@ -36,7 +36,7 @@ _TABS = _settings_tabs()
 
 def _get_config_tab(config: dict[str, Any], tab_name: str) -> dict[str, Any]:
     """Get a configuration tab by name from globalConfig.json."""
-    tabs = config["pages"]["configuration"]["tabs"]
+    tabs: list[dict[str, Any]] = config["pages"]["configuration"]["tabs"]
     return next(t for t in tabs if t.get("name") == tab_name)
 
 

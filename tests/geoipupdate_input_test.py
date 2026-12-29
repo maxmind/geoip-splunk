@@ -52,7 +52,7 @@ sys.modules["solnlib.conf_manager"] = mock_conf_manager
 sys.modules["solnlib.soln_exceptions"] = mock_soln_exceptions
 
 # Now we can import geoipupdate_input since solnlib is mocked
-from geoipupdate_input import (  # noqa: E402  # type: ignore[import-not-found]
+from geoipupdate_input import (  # noqa: E402
     GeoIPUpdateInput,
     _get_account_credentials,
     _get_database_names,
@@ -60,7 +60,7 @@ from geoipupdate_input import (  # noqa: E402  # type: ignore[import-not-found]
     _sync_replication_marker_from_settings,
 )
 from pygeoipupdate import Config as PyGeoIPUpdateConfig  # noqa: E402
-from pygeoipupdate.errors import (  # noqa: E402  # type: ignore[import-not-found]
+from pygeoipupdate.errors import (  # noqa: E402
     GeoIPUpdateError,
 )
 

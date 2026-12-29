@@ -23,8 +23,8 @@ sys.modules["splunktaucclib"] = mock_splunktaucclib
 sys.modules["splunktaucclib.rest_handler"] = mock_rest_handler
 sys.modules["splunktaucclib.rest_handler.admin_external"] = mock_admin_external
 
-import geoip_utils  # noqa: E402  # type: ignore[import-not-found]
-from geoip_handler import (  # noqa: E402  # type: ignore[import-not-found]
+import geoip_utils  # noqa: E402
+from geoip_handler import (  # noqa: E402
     _run_update_background,
     trigger_background_update,
 )
